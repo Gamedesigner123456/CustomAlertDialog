@@ -12,7 +12,7 @@
     android:id="@+id/txttitle"
     android:text="Welcome"
     android:textStyle="bold"
-    android:textSize="30sp"
+    android:textSize="31sp"
     android:layout_marginTop="30dp"
     android:gravity="center"
     />
