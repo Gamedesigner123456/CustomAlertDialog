@@ -7,9 +7,9 @@
 
     >
 <TextView
+    android:id="@+id/txttitle"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:id="@+id/txttitle"
     android:text="Welcome"
     android:textStyle="bold"
     android:textSize="31sp"
@@ -18,15 +18,25 @@
     />
 
     <EditText
+        android:id="@+id/edttxt"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:id="@+id/edttxt"
         android:hint="Enter Your Name"
         android:textStyle="bold"
         android:textSize="24sp"
         android:layout_marginTop="20dp"
         android:inputType="textPersonName"
 
+        />
+
+    <Button
+        android:id="@+id/submit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:textSize="30dp"
+        android:layout_marginTop="20dp"
+        android:translationX="200dp"
         />
 
 </LinearLayout>
