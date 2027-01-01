@@ -4,7 +4,8 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
-
+    android:padding="20dp"
+     android:background="@drawable/dialog_background"
     >
 <TextView
     android:id="@+id/txttitle"
@@ -25,6 +26,8 @@
         android:textStyle="bold"
         android:textSize="24sp"
         android:layout_marginTop="20dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
         android:inputType="textPersonName"
 
         />
@@ -35,7 +38,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
         android:text="Submit"
-        android:textSize="30dp"
-        android:translationX="150dp" />
+        android:textSize="30sp"
+        android:layout_gravity="end"/>
 
 </LinearLayout>

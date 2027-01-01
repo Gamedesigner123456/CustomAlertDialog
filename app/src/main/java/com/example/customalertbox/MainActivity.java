@@ -35,10 +35,11 @@ public class MainActivity extends AppCompatActivity {
                 EditText edttxt = dialogview.findViewById(R.id.edttxt);
                 Button submit  = dialogview.findViewById(R.id.submit);
                 AlertDialog dialog = builder.create();
+
                 submit.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        String name = edttxt.getText().toString();
+                        String name = edttxt.getText().toString().trim();
                         if(name.isEmpty())
                         {
                             edttxt.setError("Enter your name");
