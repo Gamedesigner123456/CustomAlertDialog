@@ -39,8 +39,14 @@ public class MainActivity extends AppCompatActivity {
                     @Override
                     public void onClick(View v) {
                         String name = edttxt.getText().toString();
-                        Toast.makeText(MainActivity.this, "  "+name, Toast.LENGTH_SHORT).show();
-                        dialog.dismiss();
+                        if(name.isEmpty())
+                        {
+                            edttxt.setError("Enter your name");
+                        }
+                        else {
+                            Toast.makeText(MainActivity.this, "  " + name, Toast.LENGTH_SHORT).show();
+                            dialog.dismiss();
+                        }
                     }
                 });
 
